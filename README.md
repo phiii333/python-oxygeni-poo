@@ -1,3 +1,6 @@
+# Diagrama de Classes
+
+```mermaid
 classDiagram
     class Pessoa {
         +nome
@@ -10,21 +13,24 @@ classDiagram
 
     class Aluno {
         +__init__(nome, idade, cpf, ra)
-        +saudacao() Boa tarde!
+        +saudacao() str
     }
 
     class Professor {
         +__init__(nome, idade, cpf, ra)
-        +saudacao() Boa noite!
+        +saudacao() str
     }
 
     class Funcionario {
         +__init__(nome, idade, cpf, ra)
-        +saudacao() Olá!
+        +saudacao() str
     }
+
+    note for Aluno "saudacao() retorna: Boa tarde!"
+    note for Professor "saudacao() retorna: Boa noite!"
+    note for Funcionario "saudacao() retorna: Olá!"
 
     Pessoa <|-- Aluno
     Pessoa <|-- Professor
     Pessoa <|-- Funcionario
-
-   
+```
